@@ -7,7 +7,7 @@ export default defineConfig({
   title: '《468480》设定集',
   description: '回归年 366 日 · 全人类清醒总额 468,480 小时 · 双向动态调相世界观设定文档',
   cleanUrls: true,
-  srcExclude: ['README.md'],
+  srcExclude: ['README.md', 'audit/**', 'story/parts/**'],
   markdown: {
     config: (md) => {
       md.use(katex, {
@@ -35,6 +35,7 @@ export default defineConfig({
     nav: [
       { text: '首页', link: '/' },
       { text: '核心大纲', link: '/main' },
+      { text: '正文', link: '/story/act1' },
       { text: '设定索引', link: '/infra/README' },
       { text: '行业深剖', link: '/professions/README' },
     ],
@@ -45,6 +46,18 @@ export default defineConfig({
           { text: '《468480》大纲', link: '/main' },
           { text: '世界观基建与社会生态索引', link: '/infra/README' },
           { text: '重点行业专业剖面索引', link: '/professions/README' },
+        ],
+      },
+      {
+        text: '正文',
+        items: [
+          { text: '分场大纲', link: '/story/scenes' },
+          { text: '第一幕：十六小时', link: '/story/act1' },
+          { text: '第二幕上：藏在眼皮底下', link: '/story/act2-upper' },
+          { text: '中点：元旦', link: '/story/midpoint' },
+          { text: '第二幕下：无处可藏', link: '/story/act2-lower' },
+          { text: '第三幕：这一天', link: '/story/act3' },
+          { text: '尾声：之后', link: '/story/epilogue' },
         ],
       },
       {

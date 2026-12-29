@@ -9,6 +9,9 @@ hero:
       text: 阅读总纲 (main.md)
       link: /main
     - theme: alt
+      text: 阅读正文
+      link: /story/act1
+    - theme: alt
       text: 浏览基建设定集
       link: /infra/README
     - theme: alt
